@@ -10,7 +10,7 @@
 
 ### Cloner le dépôt
 ```bash
-git clone git@github.com:organisation/projet.git
+git clone git@github.com/marcyannick1/roomly
 cd projet
 ```
 
